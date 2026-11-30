@@ -2,6 +2,8 @@
 
 A Spring Boot currency converter with a static web page served by the same application. The browser calls the API on the same origin, so no frontend server or separate API URL is needed.
 
+live preview : https://currency-converter-go3w.onrender.com/
+
 ## Run locally
 
 You need Java 21. From the repository root, start the application with the Maven wrapper:
